@@ -1,1 +1,1 @@
-print("This is the first program from Lab")
+print("This is the first program from Lab Dot")
